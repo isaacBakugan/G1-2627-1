@@ -6,281 +6,281 @@
       "id": "tue9-tf-1",
       "reading": "tuesday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #1 sobre la lectura del martes de la semana 9",
+      "statement": "Según la lectura, es más fructífero definir un modelo de lenguaje natural como una distribución de probabilidad sobre oraciones que como un conjunto definitivo de oraciones.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 2,
+      "source_quote": "it is more fruitful to define a natural language model as a probability distribution over sentences rather than a definitive set"
     },
     {
       "id": "tue9-tf-2",
       "reading": "tuesday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #2 sobre la lectura del martes de la semana 9",
+      "statement": "En un modelo trigram, descrito como una cadena de Markov de orden 3, la probabilidad de cada carácter depende de los tres caracteres inmediatamente anteriores.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 5,
+      "source_quote": "So in a trigram model (Markov chain of order 2)"
     },
     {
       "id": "tue9-tf-3",
       "reading": "tuesday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #3 sobre la lectura del martes de la semana 9",
+      "statement": "En el modelo de bolsa de palabras (unigram) se pierde la noción del orden de las palabras, por lo que el modelo asigna la misma probabilidad a cualquier permutación de un texto.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 5,
+      "source_quote": "a unigram model gives the same probability to any permutation of a text"
     },
     {
       "id": "tue9-tf-4",
       "reading": "tuesday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #4 sobre la lectura del martes de la semana 9",
+      "statement": "Según la lectura, una ventaja del modelo Booleano de recuperación de información es que el grado de relevancia de un documento es un valor continuo que permite ordenar los resultados.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 7,
+      "source_quote": "the degree of relevance of a document is a single bit"
     },
     {
       "id": "tue9-tf-5",
       "reading": "tuesday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #5 sobre la lectura del martes de la semana 9",
+      "statement": "A diferencia de PageRank, el algoritmo HITS es una medida dependiente de la consulta, por lo que debe calcularse de nuevo para cada consulta.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 6,
+      "source_quote": "it is a query-dependent measure: it rates pages with respect to a query. That means that it must be computed anew for each query"
     },
     {
       "id": "tue9-mc-1",
       "reading": "tuesday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #1 sobre la lectura del martes de la semana 9",
+      "statement": "Según la lectura, ¿con qué exactitud identifican los sistemas informáticos el idioma en que está escrito un texto?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: Con alrededor del 95 % de exactitud",
+        "Opción B: Con más del 99 % de exactitud",
+        "Opción C: Con cerca del 80 % de exactitud",
+        "Opción D: Con apenas un 50 % de exactitud"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción B: Con más del 99 % de exactitud",
+      "difficulty_level": 2,
+      "source_quote": "Computer systems identify languages with greater than 99% accuracy"
     },
     {
       "id": "tue9-mc-2",
       "reading": "tuesday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #2 sobre la lectura del martes de la semana 9",
+      "statement": "¿Cómo se llama el suavizado que propone que, si una variable booleana ha sido falsa en las n observaciones hechas, la estimación de P(X = true) sea 1/(n + 2)?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: Suavizado de Kneser-Ney",
+        "Opción B: Interpolación lineal de trigramas, bigramas y unigramas",
+        "Opción C: Suavizado de Witten-Bell",
+        "Opción D: Suavizado de Laplace (add-one)"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción D: Suavizado de Laplace (add-one)",
+      "difficulty_level": 3,
+      "source_quote": "Laplace smoothing (also called add-one smoothing)"
     },
     {
       "id": "tue9-mc-3",
       "reading": "tuesday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #3 sobre la lectura del martes de la semana 9",
+      "statement": "Suponga que en un lenguaje hay 100 caracteres y el modelo dice que todos son igualmente probables. ¿Cuál es la perplejidad del modelo para una secuencia de cualquier longitud?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: 100",
+        "Opción B: 1",
+        "Opción C: 10",
+        "Opción D: 0,01"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción A: 100",
+      "difficulty_level": 4,
+      "source_quote": "Suppose there are 100 characters in our language, and our model says they are all equally likely. Then for a sequence of any length, the perplexity will be 100."
     },
     {
       "id": "tue9-mc-4",
       "reading": "tuesday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #4 sobre la lectura del martes de la semana 9",
+      "statement": "En un corpus de 100 documentos, un sistema devuelve 40 documentos, de los cuales 30 son relevantes, y otros 20 documentos relevantes quedan fuera del resultado. Según las definiciones de la lectura, ¿cuáles son la precisión y el recall?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: Precisión de 0,60 y recall de 0,75",
+        "Opción B: Precisión de 0,30 y recall de 0,50",
+        "Opción C: Precisión de 0,75 y recall de 0,60",
+        "Opción D: Precisión de 0,75 y recall de 0,75"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción C: Precisión de 0,75 y recall de 0,60",
+      "difficulty_level": 7,
+      "source_quote": "Recall measures the proportion of all the relevant documents in the collection that are in the result set."
     },
     {
       "id": "tue9-mc-5",
       "reading": "tuesday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #5 sobre la lectura del martes de la semana 9",
+      "statement": "¿Por qué el sistema ASKMSR trata la respuesta a preguntas como un problema de precisión y no de recall?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: Porque analiza la correferencia de los pronombres y el significado de cada verbo para entender el pasaje",
+        "Opción B: Porque parte de que la mayoría de las preguntas se responden muchas veces en la Web, así que basta con encontrar una sola de las formas de la respuesta",
+        "Opción C: Porque consulta una única enciclopedia donde cada pregunta tiene una sola entrada",
+        "Opción D: Porque necesita cubrir todas las maneras distintas en que podría estar redactada la respuesta"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción B: Porque parte de que la mayoría de las preguntas se responden muchas veces en la Web, así que basta con encontrar una sola de las formas de la respuesta",
+      "difficulty_level": 8,
+      "source_quote": "It is based on the intuition that most questions will be answered many times on the Web, so question answering should be thought of as a problem in precision, not recall."
     },
     {
       "id": "thu9-tf-1",
       "reading": "thursday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #1 sobre la lectura del jueves de la semana 9",
+      "statement": "La lectura señala que los análisis tácticos se conocen también como mapas de influencia, una técnica pionera y muy aplicada en los juegos de estrategia en tiempo real.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 2,
+      "source_quote": "Influence mapping is a technique pioneered and widely applied in real-time strategy games"
     },
     {
       "id": "thu9-tf-2",
       "reading": "thursday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #2 sobre la lectura del jueves de la semana 9",
+      "statement": "Según los autores, la caída lineal de la influencia con la distancia debe descartarse en la práctica porque da malos resultados.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 4,
+      "source_quote": "the linear drop off is perfectly reasonable and gives good results"
     },
     {
       "id": "thu9-tf-3",
       "reading": "thursday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #3 sobre la lectura del jueves de la semana 9",
+      "statement": "En el método de inundación de mapa (map flooding) se asume que la influencia de cada ubicación es igual a la mayor influencia aportada por cualquier unidad.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 6,
+      "source_quote": "the influence of each location is equal to the largest influence contributed by any unit"
     },
     {
       "id": "thu9-tf-4",
       "reading": "thursday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #4 sobre la lectura del jueves de la semana 9",
+      "statement": "En un frag-map que aprende en línea, los valores del mapa se alejan gradualmente de cero con el tiempo para que el personaje conserve lo aprendido en las pruebas.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 7,
+      "source_quote": "to gradually move all the values in the map toward zero"
     },
     {
       "id": "thu9-tf-5",
       "reading": "thursday-week-9",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #5 sobre la lectura del jueves de la semana 9",
+      "statement": "El filtro gaussiano se puede aplicar en dos pasos: primero una actualización con los vecinos verticales y luego otra con los vecinos horizontales.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 5,
+      "source_quote": "We can separate them out into two steps: first an update based on neighboring vertical values and second using neighboring horizontal values."
     },
     {
       "id": "thu9-mc-1",
       "reading": "thursday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #1 sobre la lectura del jueves de la semana 9",
+      "statement": "Según la lectura, ¿cómo se calcula la influencia de todo un bando sobre una ubicación del mapa?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: Tomando únicamente la influencia de la unidad más fuerte del bando",
+        "Opción B: Promediando la influencia de las unidades de ambos bandos",
+        "Opción C: Sumando la influencia de cada unidad que pertenece a ese bando",
+        "Opción D: Multiplicando la influencia de cada unidad por su distancia al enemigo"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción C: Sumando la influencia de cada unidad que pertenece a ese bando",
+      "difficulty_level": 3,
+      "source_quote": "The influence for a whole side is found by simply summing the influence of each unit belonging to that side."
     },
     {
       "id": "thu9-mc-2",
       "reading": "thursday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #2 sobre la lectura del jueves de la semana 9",
+      "statement": "¿Qué tipo de análisis táctico cambia lentamente durante la partida y puede actualizarse poco a poco, como la influencia militar en un juego de estrategia en tiempo real?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: Las propiedades evolutivas (categoría 2), aptas para un procesamiento interrumpible",
+        "Opción B: Las propiedades estáticas (categoría 1), que se calculan fuera de línea",
+        "Opción C: Las propiedades dinámicas (categoría 3), que cambian tan rápido que requieren consultas ad hoc",
+        "Opción D: Las propiedades que solo se calculan una vez al cargar el nivel y nunca cambian"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción A: Las propiedades evolutivas (categoría 2), aptas para un procesamiento interrumpible",
+      "difficulty_level": 4,
+      "source_quote": "In the second category are those analyses that change slowly during the course of the game."
     },
     {
       "id": "thu9-mc-3",
       "reading": "thursday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #3 sobre la lectura del jueves de la semana 9",
+      "statement": "Para decidir dónde colocar la siguiente torre de radar, la lectura combina tres análisis (seguridad, visibilidad y distancia a otras torres). ¿Qué fórmula de calidad propone?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: Calidad = Seguridad + Visibilidad − Distancia a la torre más cercana",
+        "Opción B: Calidad = Visibilidad ÷ (Seguridad × Distancia a la torre más cercana)",
+        "Opción C: Calidad = Seguridad × Distancia a la torre más cercana ÷ Visibilidad",
+        "Opción D: Calidad = Seguridad × Visibilidad × Distancia a la torre más cercana"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción D: Calidad = Seguridad × Visibilidad × Distancia a la torre más cercana",
+      "difficulty_level": 5,
+      "source_quote": "Quality = Security × Visibility × Distance,"
     },
     {
       "id": "thu9-mc-4",
       "reading": "thursday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #4 sobre la lectura del jueves de la semana 9",
+      "statement": "¿Qué regla de autómata celular usa la lectura para expandir un área de seguridad y suavizar su perfil?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: Una ubicación es segura si al menos uno de sus ocho vecinos es seguro",
+        "Opción B: Una ubicación es segura si al menos cuatro de sus ocho vecinos (o el 50 % en los bordes) son seguros",
+        "Opción C: Una ubicación es segura solo si sus ocho vecinos son seguros",
+        "Opción D: Una ubicación es segura si exactamente tres de sus ocho vecinos son seguros"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción B: Una ubicación es segura si al menos cuatro de sus ocho vecinos (o el 50 % en los bordes) son seguros",
+      "difficulty_level": 6,
+      "source_quote": "A location is secure if at least four of its eight neighbors (or 50% for edges) are secure."
     },
     {
       "id": "thu9-mc-5",
       "reading": "thursday-week-9",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #5 sobre la lectura del jueves de la semana 9",
+      "statement": "¿Qué regla práctica recomiendan los autores para que un autómata celular de análisis táctico se estabilice con el tiempo?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: Usar una banda de dos a tres vecinos, como en el Juego de la Vida",
+        "Opción B: Actualizar siempre las ubicaciones en orden de lectura, de izquierda a derecha",
+        "Opción C: Fijar un solo umbral en las reglas",
+        "Opción D: Añadir reglas más complejas para introducir dinamismo en el juego"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción C: Fijar un solo umbral en las reglas",
+      "difficulty_level": 8,
+      "source_quote": "a simple rule of thumb is to set only one threshold in rules"
     },
     {
       "id": "tue10-tf-1",
