@@ -426,141 +426,141 @@
       "id": "tue11-tf-1",
       "reading": "tuesday-week-11",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #1 sobre la lectura del martes de la semana 11",
+      "statement": "En los autómatas celulares presentados, el estado de una celda depende de ella misma y de sus vecinos inmediatos. ",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 2,
+      "source_quote": "At every step there is then a definite rule that determines the color of a given cell from the color of that cell and its immediate left and right neighbors on the step before."
     },
     {
       "id": "tue11-tf-2",
       "reading": "tuesday-week-11",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #2 sobre la lectura del martes de la semana 11",
+      "statement": "Según Wolfram, la regla 90 produce un patrón completamente aleatorio, sin ninguna estructura reconocible.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 3,
+      "source_quote": "each of these pieces is essentially just a smaller copy of the whole pattern, with still smaller copies nested in a very regular way inside it."
     },
     {
       "id": "tue11-tf-3",
       "reading": "tuesday-week-11",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #3 sobre la lectura del martes de la semana 11",
+      "statement": "En la regla 30, una condición inicial con una sola celda negra puede dar lugar a un comportamiento muy complejo.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 5,
+      "source_quote": "even though the underlying rules for a system are simple, and even though the system is started from simple initial conditions, the behavior that the system shows can nevertheless be highly complex."
     },
     {
       "id": "tue11-tf-4",
       "reading": "tuesday-week-11",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #4 sobre la lectura del martes de la semana 11",
+      "statement": "En la regla 110, las estructuras localizadas evolucionan independientemente y sus interacciones no afectan la complejidad del patrón.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 7,
+      "source_quote": "And on their own, each of these structures works in a fairly simple way. But as the pictures illustrate, their various interactions can have very complicated effects."
     },
     {
       "id": "tue11-tf-5",
       "reading": "tuesday-week-11",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #5 sobre la lectura del martes de la semana 11",
+      "statement": "Wolfram sostiene que la intuición desarrollada en ingeniería suele favorecer sistemas predecibles y por eso puede ocultar la complejidad que surge de reglas simples.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 8,
+      "source_quote": "Yet to do this reliably, we have to restrict ourselves to systems whose behavior we can readily understand and predict—for unless we can foresee how a system will behave, we cannot be sure that the system will do what we want."
     },
     {
       "id": "tue11-mc-1",
       "reading": "tuesday-week-11",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #1 sobre la lectura del martes de la semana 11",
+      "statement": "¿Qué patrón genera la regla 254 cuando comienza con una única celda negra?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Una región creciente rellena uniformemente de negro",
+        "Una estructura de triángulos anidados",
+        "Una secuencia sin regularidad detectable",
+        "Un patrón de estructuras móviles que colisionan"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Una región creciente rellena uniformemente de negro",
+      "difficulty_level": 2,
+      "source_quote": "starting with a single black cell in the center this rule then leads to a simple growing pattern uniformly filled with black."
     },
     {
       "id": "tue11-mc-2",
       "reading": "tuesday-week-11",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #2 sobre la lectura del martes de la semana 11",
+      "statement": "¿Qué característica distingue al patrón generado por la regla 90?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Se vuelve totalmente blanco después de unos pasos",
+        "Contiene triángulos anidados con estructura autosimilar",
+        "Alterna exclusivamente franjas verticales uniformes",
+        "Presenta únicamente ruido sin repetición geométrica"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Contiene triángulos anidados con estructura autosimilar",
+      "difficulty_level": 4,
+      "source_quote": "Patterns with nested structure of this kind are often called “fractal” or “self-similar”."
     },
     {
       "id": "tue11-mc-3",
       "reading": "tuesday-week-11",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #3 sobre la lectura del martes de la semana 11",
+      "statement": "¿Qué observó Wolfram al analizar la secuencia de colores bajo la celda negra inicial de la regla 30 durante un millón de pasos?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "La secuencia se repitió cada siete pasos",
+        "Se transformó en una sucesión totalmente negra",
+        "No se repitió y las pruebas no detectaron desviaciones significativas de la aleatoriedad",
+        "Se estabilizó tras los primeros mil pasos"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "No se repitió y las pruebas no detectaron desviaciones significativas de la aleatoriedad",
+      "difficulty_level": 6,
+      "source_quote": "And in the first million steps in this sequence, for example, it never repeats, and indeed none of the tests I have ever done on it show any meaningful deviation at all from perfect randomness."
     },
     {
       "id": "tue11-mc-4",
       "reading": "tuesday-week-11",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #4 sobre la lectura del martes de la semana 11",
+      "statement": "¿Qué sucede finalmente en el experimento de la regla 110 después de aproximadamente 2780 pasos?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Desaparecen todas las estructuras y queda un fondo negro",
+        "Se obtiene un patrón totalmente aleatorio sin recurrencia",
+        "La evolución se detiene porque las celdas dejan de cambiar",
+        "Sobrevive una estructura cuya interacción con franjas periódicas produce un comportamiento que se repite cada 240 pasos"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Sobrevive una estructura cuya interacción con franjas periódicas produce un comportamiento que se repite cada 240 pasos",
+      "difficulty_level": 8,
+      "source_quote": "the outcome is finally clear after about 2780 steps: one structure survives, and that structure interacts with the periodic stripes coming from the left to produce behavior that repeats every 240 steps."
     },
     {
       "id": "tue11-mc-5",
       "reading": "tuesday-week-11",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #5 sobre la lectura del martes de la semana 11",
+      "statement": "Según Wolfram, ¿qué enfoque favorece descubrir fenómenos cuya existencia todavía se desconoce?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Deducir el resultado esperado antes de cada simulación",
+        "Realizar experimentos sistemáticos y generales y examinar los resultados con pocas ideas preconcebidas",
+        "Estudiar únicamente modelos matemáticos ya consolidados",
+        "Evitar experimentar con programas que no tengan una tarea específica"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Realizar experimentos sistemáticos y generales y examinar los resultados con pocas ideas preconcebidas",
+      "difficulty_level": 9,
+      "source_quote": "the only way to find phenomena that one does not already know exist is to do very systematic and general experiments, and then to look at the results with as few preconceptions as possible."
     }
   ]
 }
