@@ -286,141 +286,141 @@
       "id": "tue10-tf-1",
       "reading": "tuesday-week-10",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #1 sobre la lectura del martes de la semana 10",
+      "statement": "Según las reglas de Conway, una celda vacía que tiene exactamente tres vecinos se convierte en una celda de nacimiento.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 2,
+      "source_quote": "Each empty cell adjacent to exactly three neighbors--no more, no fewer--is a birth cell."
     },
     {
       "id": "tue10-tf-2",
       "reading": "tuesday-week-10",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #2 sobre la lectura del martes de la semana 10",
+      "statement": "En el juego de la vida, los nacimientos y muertes se aplican uno por uno, así que un contador recién nacido puede provocar otras muertes en la misma generación.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 4,
+      "source_quote": "Because births and deaths occur simultaneously, newborn counters play no role in causing other deaths and births."
     },
     {
       "id": "tue10-tf-3",
       "reading": "tuesday-week-10",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #3 sobre la lectura del martes de la semana 10",
+      "statement": "Conway conjetura que existen configuraciones con un número finito de contadores capaces de crecer sin límite.",
       "options": [
         "Verdadero",
         "Falso"
       ],
-      "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Falso",
+      "difficulty_level": 7,
+      "source_quote": "Conway conjectures that no pattern can grow without limit."
     },
     {
       "id": "tue10-tf-4",
       "reading": "tuesday-week-10",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #4 sobre la lectura del martes de la semana 10",
+      "statement": "Según Gardner, cuando un patrón se vuelve simétrico ya no puede perder esa simetría, aunque esta puede volverse más rica.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "difficulty_level": 5,
+      "source_quote": "Once this happens the symmetry cannot be lost, although it may increase in richness."
     },
     {
       "id": "tue10-tf-5",
       "reading": "tuesday-week-10",
       "type": "true_false",
-      "statement": "PONGAN AQUÍ SU PREGUNTA VERDADERO/FALSO #5 sobre la lectura del martes de la semana 10",
+      "statement": "Un único organismo o cualquier par de contadores desaparece en el primer movimiento, sin importar dónde se coloquen.",
       "options": [
         "Verdadero",
         "Falso"
       ],
       "correct_option": "Verdadero",
       "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "source_quote": "A single organism or any pair of counters, wherever placed, will obviously vanish on the first move."
     },
     {
       "id": "tue10-mc-1",
       "reading": "tuesday-week-10",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #1 sobre la lectura del martes de la semana 10",
+      "statement": "Según el artículo, ¿a qué velocidad se desplaza el planeador (glider) a través del tablero?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: A la velocidad de la luz",
+        "Opción B: A un cuarto de la velocidad de la luz",
+        "Opción C: A la mitad de la velocidad de la luz",
+        "Opción D: A un octavo de la velocidad de la luz"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción B: A un cuarto de la velocidad de la luz",
+      "difficulty_level": 7,
+      "source_quote": "one says that it glides across the field at a fourth the speed of light."
     },
     {
       "id": "tue10-mc-2",
       "reading": "tuesday-week-10",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #2 sobre la lectura del martes de la semana 10",
+      "statement": "Según las reglas de Conway, ¿cuántos contadores vecinos necesita un contador para sobrevivir a la siguiente generación?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: Uno o dos",
+        "Opción B: Exactamente tres",
+        "Opción C: Cuatro o más",
+        "Opción D: Dos o tres"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción D: Dos o tres",
+      "difficulty_level": 2,
+      "source_quote": "Every counter with two or three neighboring counters survives for the next generation."
     },
     {
       "id": "tue10-mc-3",
       "reading": "tuesday-week-10",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #3 sobre la lectura del martes de la semana 10",
+      "statement": "¿Cuál es el único pentominó que no termina rápidamente, ya sea desapareciendo, estabilizándose u oscilando?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: El pentominó T",
+        "Opción B: El pentominó R",
+        "Opción C: El pentominó L",
+        "Opción D: El pentominó U"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción B: El pentominó R",
+      "difficulty_level": 6,
+      "source_quote": "The only pentomino that does not end quickly (by vanishing, becoming stable or oscillating) is the R pentomino"
     },
     {
       "id": "tue10-mc-4",
       "reading": "tuesday-week-10",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #4 sobre la lectura del martes de la semana 10",
+      "statement": "¿Qué nombre le da Conway al oscilador de período 2 formado por una fila de tres contadores que alterna entre horizontal y vertical?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: Blinker (intermitente)",
+        "Opción B: Beehive (colmena)",
+        "Opción C: Block (bloque)",
+        "Opción D: Glider (planeador)"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción A: Blinker (intermitente)",
+      "difficulty_level": 3,
+      "source_quote": "It alternates between horizontal and vertical rows of three. Conway calls it a \"blinker\"."
     },
     {
       "id": "tue10-mc-5",
       "reading": "tuesday-week-10",
       "type": "multiple_choice",
-      "statement": "PONGAN AQUÍ SU PREGUNTA DE SELECCIÓN SIMPLE #5 sobre la lectura del martes de la semana 10",
+      "statement": "¿Cuál es el período del ciclo de vida del oscilador llamado pulsar CP 48-56-72?",
       "options": [
-        "Opción A (edítenla)",
-        "Opción B (edítenla)",
-        "Opción C (edítenla)",
-        "Opción D (edítenla)"
+        "Opción A: 2",
+        "Opción B: 8",
+        "Opción C: 3",
+        "Opción D: 15"
       ],
-      "correct_option": "Opción A (edítenla)",
-      "difficulty_level": 1,
-      "source_quote": "PONGAN AQUÍ LA CITA TEXTUAL DE LA LECTURA que justifica la respuesta correcta"
+      "correct_option": "Opción C: 3",
+      "difficulty_level": 8,
+      "source_quote": "is an oscillator with a life cycle of period 3."
     },
     {
       "id": "tue11-tf-1",
