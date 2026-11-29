@@ -1,0 +1,164 @@
+Para organizarnos
+
+Les dejo cómo la dividimos y lo que tenemos que decidir.
+Marquen lo que vayan terminando.
+
+
+1. QUÉ HAY QUE HACER
+Un solo archivo, simcity.py, con una cuadrícula de 29 columnas (A..AC) x
+15 filas, cada celda de 3 caracteres. Comandos: r / c / i (zonas 3x3),
+a (arteria), guardar, cargar, salir y Enter (un tick).
+También hay que entregar ciudad.txt (una ciudad guardada que se pueda
+cargar, modificar y correr un tick).
+
+Rúbrica: 50 % poder agregar una zona desde la cuadrícula en blanco,
+50 % que la ciudad cargada se actualice según la mayoría de las reglas.
+O sea que la parte de la cuadrícula y los comandos ya vale la mitad.
+
+IMPORTANTE:
+  - Solo librería estándar, rutas relativas, input() para los comandos.
+  - Imprimir la cuadrícula completa tras cada cambio y cada tick.
+  - Los errores empiezan con "Error" y no cambian la cuadrícula.
+  - Código en inglés, mensajes para el usuario en español.
+  - "salir" y fin de entrada (EOF) terminan sin error.
+  - Comentario al inicio de simcity.py con nuestras decisiones (sección 3).
+  - Que el historial de commits muestre quién hizo qué.
+
+
+2. REPARTO Y PASOS
+Parte 1 - cuadrícula y comandos (Lista)
+  [x] Letras de columna (A..Z, AA, AB, AC) y leer la celda del comando
+  [x] Dibujar la cuadrícula con encabezado y 15 filas
+  [x] Comandos r / c / i / a con sus errores (celda ocupada, fuera de la
+      cuadrícula, arterias solapadas, cruce ":+:")
+  [x] Ciclo principal: prompt, Enter, salir, EOF, comando inválido
+
+Parte 2 - guardar y cargar (Lista)
+  [x] Formato del archivo (ver E1) y comandos guardar / cargar
+  [x] Si cargar falla, la cuadrícula actual no cambia
+
+Parte 3 - ticks y reglas                        
+  [ ] Tráfico de cada celda de arteria (ver D3: suma de zonas, o promedio
+      de las vecinas si no toca ninguna zona)
+  [ ] Votos de la zona residencial                
+  [ ] Votos de la zona comercial                  
+  [ ] Votos de la zona industrial                 
+  [ ] Aplicar todo a la vez y recordar quién decreció en el tick anterior
+  [ ] Dibujar niveles (mayúsculas en orden de lectura) y tráfico como en la
+      Figura 5 ("444", "|6|", ":3:")
+
+Parte 4 - cierre
+  [ ] ciudad.txt (con guardar; al menos una zona y una arteria)
+  [ ] Cargarla, agregar una zona y correr varios ticks
+  [ ] Revisar la lista de la sección 6, commit y push
+
+
+3. DECISIONES
+El enunciado no define estas reglas y nos pide elegir una y aplicarla
+siempre igual. La que pensé es la opción con (*).
+
+D1. ¿Qué es "a 10 celdas o menos"?
+    - ¿Contamos solo pasos rectos o también diagonales?
+        ( ) Solo rectos (|filas| + |columnas|)
+        (*) También diagonales (el mayor entre |filas| y |columnas|)
+        ( ) En línea recta (raíz de filas^2 + columnas^2)
+    - ¿Medimos desde el centro de cada zona?   (*) Sí   ( ) Desde la esquina
+    - ¿Exactamente 10 cuenta?                   (*) Sí
+    Decisión: #TODO: Hacer
+
+D2. ¿Cómo se combinan los votos?
+    Cada voto de crecimiento vale 1 y cada voto de decrecimiento vale 2.
+    - Si una zona tiene 3 votos para crecer y 1 para decrecer (= 2 votos),
+      ¿qué hace? R: #TODO: Hacer 
+    - ¿Y si empatan?        (*) Se queda igual   ( ) Crece   ( ) Decrece
+    - ¿Cuántos niveles cambia por tick?   (*) 1   ( ) Proporcional a la
+      diferencia (sube muy rápido)
+    - ¿Todas las zonas se actualizan a la vez con el estado del inicio del
+      tick?                                   (*) Sí
+    - Topes: el nivel nunca baja de 0 ni sube de 27.   (*) Sí
+    Decisión: #TODO: Hacer
+
+D3. ¿Cómo se calcula el tráfico de una celda de calle?
+    Según el enunciado: suma de las raíces cuadradas de los niveles de las
+    zonas adyacentes (nivel 16 al lado = 4; entre dos de nivel 16 = 8).
+    La Figura 5 aclara el resto: el cruce F7 no toca ninguna zona y muestra
+    3, que es el promedio de sus vecinas (F6=6, E7=4, G7=2, F8=0).
+      (*) Si la celda toca zonas: suma de sus raíces (cada zona una vez).
+          Si no toca ninguna: promedio del tráfico de las celdas de arteria
+          vecinas (arriba/abajo/izq./der., sin diagonales).
+      ( ) Sin propagación (esas celdas quedarían en 0)
+    - Ejemplo para calcular: una celda con una zona de nivel 16 a un lado y
+      otra de nivel 9 al otro. ¿Cuánto tráfico tiene? R:    #TODO: Hacer
+    Decisión: #TODO: Hacer
+
+D4. ¿Cómo se dibuja el tráfico? (según la Figura 5)
+    - Horizontal: el número llena la celda ("444"). Vertical: va al centro
+      ("|6|"). Cruce: reemplaza el "+" (":3:").
+    - Se trunca (no se redondea): 3,73 se ve como 3 y 6,83 como 6. Solo se
+      muestra si el entero es mayor que 1 (1,73 se queda como "===").
+    - ¿Y si es 10 o más?
+        (*) Un símbolo (#)    ( ) Siempre 9    ( ) Dos dígitos
+    Ojo: las reglas usan el tráfico real (por ejemplo "mayor a 5"), no el
+    truncado que se ve.
+    Decisión: #TODO: Hacer
+
+D5. Primer tick
+    "Decreció en el tick anterior" no existe todavía en el primer tick.
+      (*) Se trata como que nada decreció.
+    Al cargar un archivo: (*) se guardan y recuperan esas marcas.
+    Decisión: #TODO: Hacer
+
+D6. Arterias raras
+    - Dos arterias en la misma dirección que se pisan: (*) Error
+    - Arteria que se sale de la cuadrícula o pasa por una zona: (*) Error
+    - Cruce perpendicular: permitido, se dibuja ":+:"
+    - ¿Aceptamos "a p 7 c" igual que "a c 7 p"?   (*) Sí
+    - ¿Y una arteria de una sola celda?            (*) Sí
+    Decisión: #TODO: Hacer
+
+E1. Formato del archivo guardado
+    Hay que guardar zonas (tipo, posición, nivel), arterias y las marcas de
+    "decreció". (*) Texto simple, una línea por elemento, con una primera
+    línea que identifique el formato.   ( ) JSON
+    Decisión: #TODO: Hacer
+
+
+4. DUDAS / PENDIENTE
+  [ ] Una zona sola, sin calles ni vecinas, no recibe ningún voto y se queda
+      en nivel 0. Con la cuadrícula en blanco, ¿basta con que el tick corra
+      y se imprima, o la zona debería cambiar?
+  [ ] Figura 5: en M7 y Q7 hay un "2" suelto ("==2" y "2==") que no cuadra
+      con "el número llena la celda". Nuestra salida da "===" y "333".
+      ¿Es un descuido del dibujo? Confirmar también el promedio en el cruce.
+  [ ] Las filas llevan el número alineado a la derecha en 2 caracteres y las
+      celdas miden 3: son 89 de ancho, pero el enunciado dice 88. ¿Importa?
+      ¿Aceptamos "r c4" además de "r c 4"?
+
+
+5. PRUEBAS RÁPIDAS (python simcity.py desde la carpeta de la tarea)
+  r c 4         zona residencial en C4 (cubre C4:E6)
+  r c 4         Error: celda ocupada, la cuadrícula no cambia
+  a f 4 9       arteria vertical de F4 a F9 ("| |")
+  a c 7 p       arteria horizontal de C7 a P7; en F7 queda ":+:"
+  r g 6         Error (solapa con la arteria en G7)
+  r ab 1        Error (la zona no cabe en la columna AB)
+  r aa 13       OK (cabe justo: AA13:AC15)
+  xyz           Error: comando inválido
+  Enter         un tick: la zona de C4 sube de nivel (primera letra en
+                mayúscula) porque tiene arteria al lado
+  guardar a.txt / cargar a.txt      deja la misma ciudad
+  cargar no.txt                     Error: no existe el archivo
+  salir                             termina sin error
+  También: cerrar la entrada sin escribir "salir" no debe dar error.
+
+
+6. ANTES DE ENTREGAR
+  [ ] Equipo, integrantes y decisiones D1..D6 al inicio de simcity.py
+  [ ] ciudad.txt con al menos una zona y una arteria; "cargar ciudad.txt"
+      funciona desde la carpeta de la tarea
+  [ ] Cargada o en blanco: se puede agregar una zona y correr un tick
+  [ ] Todos los errores empiezan con "Error"
+  [ ] Sin librerías externas, sin rutas absolutas, sin curses/getch
+  [ ] Código en inglés, textos de usuario en español
+  [ ] Cada una tiene commits en el historial
+  [ ] Subido antes del cierre (lo posterior no se evalúa)
