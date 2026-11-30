@@ -38,9 +38,11 @@ Parte 2 - guardar y cargar (Lista)
   [x] Si cargar falla, la cuadrícula actual no cambia
 
 Parte 3 - ticks y reglas                        
-  [ ] Tráfico de cada celda de arteria (ver D3: suma de zonas, o promedio
-      de las vecinas si no toca ninguna zona)
-  [ ] Votos de la zona residencial                
+  [x] Tráfico de cada celda de arteria (ver D3: suma de zonas, o promedio
+      de las vecinas si no toca ninguna zona) (Giselle)
+      -> en parte3_giselle.py; falta pasarlo a simcity.py cuando estén
+         las partes 1 y 2
+  [x] Votos de la zona residencial (Giselle)                
   [ ] Votos de la zona comercial                  
   [ ] Votos de la zona industrial                 
   [ ] Aplicar todo a la vez y recordar quién decreció en el tick anterior
@@ -64,7 +66,7 @@ D1. ¿Qué es "a 10 celdas o menos"?
         ( ) En línea recta (raíz de filas^2 + columnas^2)
     - ¿Medimos desde el centro de cada zona?   (*) Sí   ( ) Desde la esquina
     - ¿Exactamente 10 cuenta?                   (*) Sí
-    Decisión: #TODO: Hacer
+    Decisión: la opción (*): Chebyshev entre centros, 10 cuenta.
 
 D2. ¿Cómo se combinan los votos?
     Cada voto de crecimiento vale 1 y cada voto de decrecimiento vale 2.
@@ -88,8 +90,9 @@ D3. ¿Cómo se calcula el tráfico de una celda de calle?
           vecinas (arriba/abajo/izq./der., sin diagonales).
       ( ) Sin propagación (esas celdas quedarían en 0)
     - Ejemplo para calcular: una celda con una zona de nivel 16 a un lado y
-      otra de nivel 9 al otro. ¿Cuánto tráfico tiene? R:    #TODO: Hacer
-    Decisión: #TODO: Hacer
+      otra de nivel 9 al otro. ¿Cuánto tráfico tiene? R: 4 + 3 = 7
+    Decisión: la opción (*), con el promedio en una sola pasada
+    (se promedia el tráfico directo de las vecinas; así F8 = 0 y F7 = 3).
 
 D4. ¿Cómo se dibuja el tráfico? (según la Figura 5)
     - Horizontal: el número llena la celda ("444"). Vertical: va al centro
