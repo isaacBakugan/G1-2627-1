@@ -1,2 +1,23 @@
 SIMCITY 1
-zona r C 5 0 0
+zona r C 4 4 0
+zona c G 4 4 0
+zona i C 8 4 0
+arteria F 4 2
+arteria F 5 2
+arteria F 6 2
+arteria C 7 1
+arteria D 7 1
+arteria E 7 1
+arteria F 7 3
+arteria G 7 1
+arteria H 7 1
+arteria I 7 1
+arteria J 7 1
+arteria K 7 1
+arteria L 7 1
+arteria M 7 1
+arteria N 7 1
+arteria O 7 1
+arteria P 7 1
+arteria F 8 2
+arteria F 9 2

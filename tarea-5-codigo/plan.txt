@@ -43,15 +43,18 @@ Parte 3 - ticks y reglas
       -> en parte3_giselle.py; falta pasarlo a simcity.py cuando estén
          las partes 1 y 2
   [x] Votos de la zona residencial (Giselle)                
-  [ ] Votos de la zona comercial                  
-  [ ] Votos de la zona industrial                 
-  [ ] Aplicar todo a la vez y recordar quién decreció en el tick anterior
-  [ ] Dibujar niveles (mayúsculas en orden de lectura) y tráfico como en la
-      Figura 5 ("444", "|6|", ":3:")
+  [x] Votos de la zona comercial (Daniela)
+  [x] Votos de la zona industrial (Daniela)
+  [x] Aplicar todo a la vez y recordar quién decreció
+      en el tick anterior (Daniela)
+  [x] Dibujar niveles (mayúsculas en orden de lectura)
+      y tráfico como en la Figura 5 (Daniela)
+      -> Implementado y probado en parte3_daniela.py.
+        Pendiente de integrar en simcity.py.
 
 Parte 4 - cierre
-  [ ] ciudad.txt (con guardar; al menos una zona y una arteria)
-  [ ] Cargarla, agregar una zona y correr varios ticks
+  [x] ciudad.txt (con guardar; al menos una zona y una arteria)
+  [x] Cargarla, agregar una zona y correr varios ticks
   [ ] Revisar la lista de la sección 6, commit y push
 
 
@@ -71,14 +74,18 @@ D1. ¿Qué es "a 10 celdas o menos"?
 D2. ¿Cómo se combinan los votos?
     Cada voto de crecimiento vale 1 y cada voto de decrecimiento vale 2.
     - Si una zona tiene 3 votos para crecer y 1 para decrecer (= 2 votos),
-      ¿qué hace? R: #TODO: Hacer 
+      ¿qué hace? R: La zona crece un nivel porque 3 > 2.
     - ¿Y si empatan?        (*) Se queda igual   ( ) Crece   ( ) Decrece
     - ¿Cuántos niveles cambia por tick?   (*) 1   ( ) Proporcional a la
       diferencia (sube muy rápido)
     - ¿Todas las zonas se actualizan a la vez con el estado del inicio del
       tick?                                   (*) Sí
     - Topes: el nivel nunca baja de 0 ni sube de 27.   (*) Sí
-    Decisión: #TODO: Hacer
+    Decisión: Se comparan los votos de crecimiento con los votos de
+decrecimiento ponderados por 2. Si los de crecimiento son mayores,
+la zona sube un nivel. Si los de decrecimiento son mayores, baja
+un nivel. En caso de empate, mantiene su nivel. Todas las zonas se
+actualizan simultáneamente y sus niveles se mantienen entre 0 y 27.
 
 D3. ¿Cómo se calcula el tráfico de una celda de calle?
     Según el enunciado: suma de las raíces cuadradas de los niveles de las
@@ -103,13 +110,21 @@ D4. ¿Cómo se dibuja el tráfico? (según la Figura 5)
         (*) Un símbolo (#)    ( ) Siempre 9    ( ) Dos dígitos
     Ojo: las reglas usan el tráfico real (por ejemplo "mayor a 5"), no el
     truncado que se ve.
-    Decisión: #TODO: Hacer
+    Decisión: El tráfico se trunca a un número entero y solo se
+muestra cuando dicho entero es mayor que 1. Si es mayor
+o igual a 10, se representa con el símbolo #.
+En arterias horizontales ocupa los tres caracteres,
+en verticales ocupa el centro y en cruces reemplaza el +.
+Las reglas utilizan el valor real del tráfico.
 
 D5. Primer tick
     "Decreció en el tick anterior" no existe todavía en el primer tick.
       (*) Se trata como que nada decreció.
     Al cargar un archivo: (*) se guardan y recuperan esas marcas.
-    Decisión: #TODO: Hacer
+    Decisión: En el primer tick ninguna zona ni celda de arteria
+se considera decrecida. Después de cada tick se registran
+los decrecimientos reales de los niveles y del tráfico.
+Estas marcas se guardan y recuperan al cargar una ciudad.
 
 D6. Arterias raras
     - Dos arterias en la misma dirección que se pisan: (*) Error
@@ -117,13 +132,19 @@ D6. Arterias raras
     - Cruce perpendicular: permitido, se dibuja ":+:"
     - ¿Aceptamos "a p 7 c" igual que "a c 7 p"?   (*) Sí
     - ¿Y una arteria de una sola celda?            (*) Sí
-    Decisión: #TODO: Hacer
+    Decisión: No se permiten arterias que se solapen en la misma
+dirección, que pasen sobre zonas o que salgan de la cuadrícula.
+Se permiten cruces perpendiculares, extremos invertidos y
+arterias de una sola celda.
 
 E1. Formato del archivo guardado
     Hay que guardar zonas (tipo, posición, nivel), arterias y las marcas de
     "decreció". (*) Texto simple, una línea por elemento, con una primera
     línea que identifique el formato.   ( ) JSON
-    Decisión: #TODO: Hacer
+    Decisión: Se utiliza un archivo de texto con el encabezado
+SIMCITY 1. Se guardan las zonas, su posición, nivel y marca
+de decrecimiento. También se guardan las celdas de arteria,
+sus direcciones y las marcas de decrecimiento del tráfico.
 
 
 4. DUDAS / PENDIENTE
